@@ -1,5 +1,7 @@
 FreeWallet
 =====
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mdws-org/freewallet-mobile/badge)](https://scorecard.dev/viewer/?uri=github.com/mdws-org/freewallet-mobile)
+
 FreeWallet is an open source mobile wallet which supports Bitcoin and Counterparty.
 
 Features
@@ -19,3 +21,5 @@ Features
 Comments or Questions?
 =====
 Submit an issue here or send email to info@freewallet.io
+
+Report a security vulnerability privately, as described in [SECURITY.md](SECURITY.md), not in a public issue.
